@@ -1,0 +1,12 @@
+python main.py  
+python -m unittest discover -s tests -v
+python -m tests.test_parser   
+python -m tests.test_solver
+python -m tests.test_parser.ValidInputTests.test_case01_matrix_and_variable_order -v
+
+python
+        from pyeqsolver import EquationParser
+        parser = EquationParser("data/input_equations.txt")
+        matrix, variables = parser.parse()
+        print(variables)
+        print(matrix)

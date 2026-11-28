@@ -6,7 +6,7 @@ from pyeqsolver.exceptions import PyEqSolverError
 
 
 def main():
-    input_file = "data/input_equations2.txt"   #data/error_infinite.txt   #tests/data/case10_missing_equals.txt
+    input_file = "data/error_dimension.txt"   #data/error_infinite.txt   #tests/data/case10_missing_equals.txt
     output_file = "data/solution.json"
     precision = 4
     exact = True
