@@ -15,7 +15,7 @@ Number = Union[float, Fraction]
 
 
 class GaussianSolver:
-    """solves a system using an augmented matrix [A | b]"""
+    """solves a system using an augmented matrix [A|b]"""
 
     TOLERANCE = 1e-9
 
@@ -156,3 +156,5 @@ class GaussianSolver:
 
         # match each variable name with its solution
         return dict(zip(self._variables, x))
+    
+    

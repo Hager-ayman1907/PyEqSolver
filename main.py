@@ -6,10 +6,10 @@ from pyeqsolver.exceptions import PyEqSolverError
 
 
 def main():
-    input_file = "data/input_equations.txt"   #data/error_infinite.txt   #tests/data/case10_missing_equals.txt
+    input_file = "data/input_equations2.txt"   #data/error_infinite.txt   #tests/data/case10_missing_equals.txt
     output_file = "data/solution.json"
     precision = 4
-    exact = False
+    exact = True
 
     exporter = JSONExporter( output_path=output_file, precision=precision)
 
